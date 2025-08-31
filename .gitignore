@@ -1,0 +1,153 @@
+# 1. Файлы Python и кэш
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+*.pyc
+
+# 2. Виртуальные окружения
+venv/
+env/
+.venv
+ENV/
+env.bak/
+venv.bak/
+pythonenv*
+
+# 3. Базы данных
+*.sqlite3
+*.db
+*.db.sqlite3
+db.sqlite3
+
+# 4. Статические файлы (в продакшене собираются отдельно)
+/staticfiles/
+/mediafiles/
+/media/
+/static/
+
+# 5. Локальные настройки и environment variables
+.env
+.env.local
+.env.dev
+.env.prod
+.env.test
+.env.*
+local_settings.py
+local.py
+settings/local.py
+secrets.py
+config.yml
+config.yaml
+
+# 6. Файлы IDE (PyCharm/VS Code)
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+.DS_Store
+Thumbs.db
+
+# 7. Файлы дистрибуции и пакетов
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+pip-wheel-metadata/
+share/python-wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# 8. Логи и кэш приложения
+*.log
+logs/
+.log
+.cache
+.coverage
+.coverage.*
+htmlcov/
+.pytest_cache/
+.mypy_cache/
+.tox/
+
+# 9. Миграции (РАСКОММЕНТИРУЙТЕ если хотите игнорировать миграции)
+# migrations/
+# */migrations/*.py
+# !*/migrations/__init__.py
+
+# 10. Файлы операционной системы
+ehthumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+*.cab
+*.msi
+*.msm
+*.msp
+
+# 11. Файлы профилирования
+.prof
+.line_profiler
+
+# 12. Jupyter Notebook
+.ipynb_checkpoints/
+*.ipynb
+
+# 13. Celery
+celerybeat-schedule.*
+celerybeat.pid
+
+# 14. Flower (мониторинг Celery)
+flower
+
+# 15. Файлы тестов
+.pytest_cache/
+test_results/
+unit.xml
+
+# 16. Файлы документации
+docs/_build/
+.pybuilder/
+
+# 17. Временные файлы
+temp/
+tmp/
+*.tmp
+*.temp
+
+# 18. Файры кэша package managers
+.pnpm-store/
+.npm/
+node_modules/
+yarn-error.log
+.lock
+package-lock.json
+yarn.lock
+
+# 19. Файлы деплоя
+.ansible/
+.vagrant/
+.terraform/
+*.tfstate
+*.tfstate.*
+
+# 20. Прочие файлы
+instance/
+.webassets-cache
+.scrapy
+.sass-cache
+/cover/
+.coverage
+.coverage.*
+autoflake.out
